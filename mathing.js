@@ -23,11 +23,11 @@ function FriscoFlowRateShower(){
 }
 //for hose
 function FriscoFlowRateHose(){
-    FlowRateInput.value = 37
+    FlowRateInput.value = 37;
 }
 //for bathtub
 function FriscoFlowRateTub(){
-    FlowRateInput.value = 21
+    FlowRateInput.value = 21;
 }
 
 //reset everything
