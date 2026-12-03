@@ -12,21 +12,22 @@ let Volume = flowrate * time;
 let BetterVolume = flowrate * (time - time * 0.75);
 VolumeText.innerText = `${Volume.toFixed(5)} liters. Did you know if you only used your tap for around ${(time * 0.75)} minutes you could have saved about ${(Volume - BetterVolume).toFixed(5)} liters?`;
 }
+}
 //applies the standard Frisco tap flow rate 
 function FriscoFlowRateTap(){
-    FlowRateInput.value = 8.32791;
+    FlowRateInput.value = 5;
 }
 //for shower
 function FriscoFlowRateShower(){
-    FlowRateInput.value = 9.46353
+    FlowRateInput.value = 8;
 }
 //for hose
 function FriscoFlowRateHose(){
-    FlowRateInput.value = 49
+    FlowRateInput.value = 37
 }
 //for bathtub
 function FriscoFlowRateTub(){
-    FlowRateInput.value = 15.1
+    FlowRateInput.value = 21
 }
 
 //reset everything
@@ -35,3 +36,4 @@ function clearCalculator(){
     FlowRateInput.value = "";
     TimeInput.value = "";
 }
+
